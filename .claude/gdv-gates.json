@@ -1,0 +1,14 @@
+{
+  "bash_gates": [
+    {
+      "gate": "production",
+      "regex": "\\bgit\\b[^|;&]*\\bpush\\b[^|;&]*(--tags\\b|--follow-tags\\b|--mirror\\b|refs/tags/|\\s(tag\\s+)?v\\d)",
+      "reason": "Pushing a v* tag deploys to production (Vercel, .github/workflows/deploy.yml)."
+    },
+    {
+      "gate": "production",
+      "regex": "\\bgh\\s+workflow\\s+run\\b",
+      "reason": "The deploy workflow started by hand deploys to production."
+    }
+  ]
+}

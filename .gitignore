@@ -34,3 +34,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .pnpm-store
+
+# GDV AI-KIT, local files
+.ai-local/
+CLAUDE.local.md
